@@ -1,0 +1,3 @@
+algorithm,cost,time_in_seconds,deviation_percentage
+GRASP,429308,637.688000,+1.7292
+ACO,432522,637.719000,+0.9934

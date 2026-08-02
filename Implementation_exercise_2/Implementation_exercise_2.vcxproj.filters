@@ -1,0 +1,117 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Source Files\Implementation_1">
+      <UniqueIdentifier>{b06df551-620b-43f0-9648-7f9e7808332b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Implementation_1">
+      <UniqueIdentifier>{4e50adcf-d6c7-4d63-809d-382c830308f2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Implementation_1\LOP">
+      <UniqueIdentifier>{3b8957e5-6900-4843-aa9d-67ecfcb5591f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Implementation_1\VND">
+      <UniqueIdentifier>{199a48a2-4c9c-4274-b21a-c829cc6147a5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Implementation_1\LOP">
+      <UniqueIdentifier>{bba65983-5f5c-4ec0-8e94-42d3e4531cb6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Implementation_1\VND">
+      <UniqueIdentifier>{dd756110-aefa-4309-9d20-f5c8102c692f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Implementation_1\Helpers">
+      <UniqueIdentifier>{5bee4302-c204-4e09-a37b-8893bb6299af}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Implementation_1\Helpers">
+      <UniqueIdentifier>{65e10e63-d70b-4f58-9a9b-4d003d4e9060}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Implementation_2">
+      <UniqueIdentifier>{dca81cbb-8a53-409f-843a-966afcf75c22}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Implementation_2">
+      <UniqueIdentifier>{41ecb95f-570b-4fd3-a1a8-b252549ac72c}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="algorithms.c">
+      <Filter>Source Files\Implementation_1\LOP</Filter>
+    </ClCompile>
+    <ClCompile Include="vnd.c">
+      <Filter>Source Files\Implementation_1\VND</Filter>
+    </ClCompile>
+    <ClCompile Include="main_vnd.c">
+      <Filter>Source Files\Implementation_1\VND</Filter>
+    </ClCompile>
+    <ClCompile Include="main_lop.c">
+      <Filter>Source Files\Implementation_1\LOP</Filter>
+    </ClCompile>
+    <ClCompile Include="instance.c">
+      <Filter>Source Files\Implementation_1\Helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="cw.c">
+      <Filter>Source Files\Implementation_1\Helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="optimization.c">
+      <Filter>Source Files\Implementation_1\Helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="utilities.c">
+      <Filter>Source Files\Implementation_1\Helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="timer.c">
+      <Filter>Source Files\Implementation_1\Helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="main.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="grasp.c">
+      <Filter>Source Files\Implementation_2</Filter>
+    </ClCompile>
+    <ClCompile Include="aco.c">
+      <Filter>Source Files\Implementation_2</Filter>
+    </ClCompile>
+    <ClCompile Include="main_sls.c">
+      <Filter>Source Files\Implementation_2</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="vnd.h">
+      <Filter>Header Files\Implementation_1\VND</Filter>
+    </ClInclude>
+    <ClInclude Include="algorithms.h">
+      <Filter>Header Files\Implementation_1\LOP</Filter>
+    </ClInclude>
+    <ClInclude Include="cw.h">
+      <Filter>Header Files\Implementation_1\Helpers</Filter>
+    </ClInclude>
+    <ClInclude Include="instance.h">
+      <Filter>Header Files\Implementation_1\Helpers</Filter>
+    </ClInclude>
+    <ClInclude Include="optimization.h">
+      <Filter>Header Files\Implementation_1\Helpers</Filter>
+    </ClInclude>
+    <ClInclude Include="timer.h">
+      <Filter>Header Files\Implementation_1\Helpers</Filter>
+    </ClInclude>
+    <ClInclude Include="utilities.h">
+      <Filter>Header Files\Implementation_1\Helpers</Filter>
+    </ClInclude>
+    <ClInclude Include="grasp.h">
+      <Filter>Header Files\Implementation_2</Filter>
+    </ClInclude>
+    <ClInclude Include="aco.h">
+      <Filter>Header Files\Implementation_2</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

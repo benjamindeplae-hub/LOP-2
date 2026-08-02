@@ -1,0 +1,58 @@
+> source("C:\\Users\\benja\\OneDrive\\Bureaublad\\vub\\master_ai\\semester_2\\heuristic\\task 2\\Implementation_exercise_2\\Implementation_exercise_2\\2_1_4_statistical_tests.R", echo = FALSE)
+Loaded 78 rows covering 39 instances and 2 algorithms.
+
+=== Mean relative percentage deviation from best known (%) ===
+ algorithm deviation_percentage
+       ACO            0.8665487
+     GRASP            0.8971026
+
+=== Standard deviation of percentage deviation per algorithm (%) ===
+ algorithm deviation_percentage
+       ACO            0.1761892
+     GRASP            0.2432619
+
+=== Total computation time per algorithm (seconds) ===
+ algorithm time_in_seconds
+     GRASP        22497.15
+       ACO        22638.97
+
+Number of instances used in paired tests: 39 
+
+=== Statistical test conclusions (alpha = 0.05 ) ===
+
+Paired t-test:
+  There is NO statistically significant difference between GRASP and ACO
+  (p = 0.3398 >= 0.05). Both algorithms perform similarly on average
+  (GRASP mean: 0.8971%, ACO mean: 0.8665%).
+
+Wilcoxon signed-rank test:
+  There is NO statistically significant difference between GRASP and ACO
+  (p = 0.4223 >= 0.05). Neither algorithm dominates the other across
+  instances in a statistically meaningful way.
+
+=== Paired t-test full results ===
+
+        Paired t-test
+
+data:  x_grasp[ok] and x_aco[ok]
+t = 0.96677, df = 38, p-value = 0.3398
+alternative hypothesis: true mean difference is not equal to 0
+95 percent confidence interval:
+ -0.03342515  0.09453284
+sample estimates:
+mean difference 
+     0.03055385 
+
+
+=== Wilcoxon signed-rank test full results ===
+
+        Wilcoxon signed rank test with continuity correction
+
+data:  x_grasp[ok] and x_aco[ok]
+V = 448, p-value = 0.4223
+alternative hypothesis: true location shift is not equal to 0
+
+
+Correlation plot saved to C:\Users\benja\OneDrive\Bureaublad\vub\master_ai\semester_2\heuristic\task 2\Implementation_exercise_2\x64\Debug\2_1_4_correlation_plot_analysis.pdf 
+Boxplot saved to C:\Users\benja\OneDrive\Bureaublad\vub\master_ai\semester_2\heuristic\task 2\Implementation_exercise_2\x64\Debug\2_1_4_deviation_boxplot_analysis.pdf 
+> 

@@ -1,0 +1,29 @@
+> source("C:\\Users\\benja\\OneDrive\\Bureaublad\\vub\\master_ai\\semester_2\\heuristic\\task 2\\Implementation_exercise_2\\Implementation_exercise_2\\rtd_plots_analysis.R", echo = FALSE)
+[1] "C:/Users/benja/OneDrive/Bureaublad/vub/master_ai/semester_2/heuristic/task 2/Implementation_exercise_2/x64/Debug"
+
+========== RTD Summary ==========
+
+  instance algorithm n_reps target_cost mean_cost sd_cost min_cost median_cost
+ N-be75eec     GRASP     25     3465413   3440678  8151.9  3428765     3439119
+ N-be75eec       ACO     25     3465413   3442666  4741.0  3432787     3442487
+  N-be75np     GRASP     25     7138453   7098037  8622.3  7077261     7095647
+  N-be75np       ACO     25     7138453   7095908  9794.4  7072797     7095294
+ max_cost mean_gap_pct sd_gap_pct best_gap_pct pct_reached
+  3463789       0.7138     0.2352       0.0469         100
+  3450054       0.6564     0.1368       0.4432         100
+  7113861       0.5662     0.1208       0.3445         100
+  7115606       0.5960     0.1372       0.3201         100
+
+
+========== Wilcoxon Tests (cost: GRASP vs ACO) ==========
+
+Instance: N-be75eec
+  W = 231,  p-value = 0.1160  (not significant)
+
+Instance: N-be75np
+  W = 351,  p-value = 0.4609  (not significant)
+
+
+Plot saved to: rtd_plots.png
+Summary saved to: rtd_summary.csv
+> 

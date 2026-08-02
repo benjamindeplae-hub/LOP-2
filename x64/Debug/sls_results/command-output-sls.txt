@@ -1,0 +1,679 @@
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+Install the latest PowerShell for new features and improvements! https://aka.ms/PSWindows
+
+PS C:\Users\benja\OneDrive\Bureaublad\vub\master_ai\semester_2\heuristic\task 2\Implementation_exercise_2\x64\Debug> $best = @{}
+PS C:\Users\benja\OneDrive\Bureaublad\vub\master_ai\semester_2\heuristic\task 2\Implementation_exercise_2\x64\Debug> Get-Content "..\..\data\best_known\best_known.txt" | ForEach-Object {
+>>     $parts = $_ -split "\s+"
+>>     if ($parts.Count -ge 2) { $best[$parts[0]] = $parts[1] }
+>> }
+PS C:\Users\benja\OneDrive\Bureaublad\vub\master_ai\semester_2\heuristic\task 2\Implementation_exercise_2\x64\Debug> Get-ChildItem "..\..\data\instances" -File | Where-Object { $_.Name -like "*150*" } | ForEach-Object {
+>>     $b = $best[$_.Name]
+>>     if ($b) { ./Implementation_exercise_2.exe -m sls -i $_.FullName -b $b}
+>>     else     { ./Implementation_exercise_2.exe -m sls -i $_.FullName}
+>> }
+Instance loaded. n = 150
+
+RNG seed: 4160193
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.1250 s
+  time limit   : 562.5000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          3453041    563.1720    +0.8553
+ACO            3452809    567.1250    +0.8619
+
+Results written to N-be75eec_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 9029163
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.2126 s
+  time limit   : 606.3000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          7126750    606.3130    +0.6631
+ACO            7119803    610.6870    +0.7600
+
+Results written to N-be75np_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 2473857
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.4188 s
+  time limit   : 709.4000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          2233315    709.4220    +0.5884
+ACO            2232009    717.8430    +0.6466
+
+Results written to N-be75oi_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 15383193
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.1156 s
+  time limit   : 557.8000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP         12176069    557.9530    +0.9085
+ACO           12196816    559.1100    +0.7397
+
+Results written to N-be75tot_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 3609897
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.0718 s
+  time limit   : 535.9000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          2856282    536.0940    +0.6763
+ACO            2857426    538.9850    +0.6366
+
+Results written to N-stabu1_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 5408713
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.3062 s
+  time limit   : 653.1000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          4300341    653.4380    +0.6285
+ACO            4305502    654.1710    +0.5092
+
+Results written to N-stabu2_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 5617781
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.0220 s
+  time limit   : 511.0000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          4486777    511.4370    +0.5247
+ACO            4481626    515.2500    +0.6389
+
+Results written to N-stabu3_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 4089295
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.0250 s
+  time limit   : 512.5000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          3203705    512.7970    +1.1065
+ACO            3204720    513.3280    +1.0751
+
+Results written to N-t59b11xx_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 1940615
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.0344 s
+  time limit   : 517.2000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          1451931    517.5160    +0.7360
+ACO            1453062    520.7810    +0.6587
+
+Results written to N-t59d11xx_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 1992684
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.1500 s
+  time limit   : 575.0000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          1531903    575.4220    +0.7663
+ACO            1529245    581.9840    +0.9385
+
+Results written to N-t59f11xx_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 398851
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.1436 s
+  time limit   : 571.8000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP           316414    572.0160    +0.7982
+ACO             316240    575.6880    +0.8528
+
+Results written to N-t59n11xx_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 7932396
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.1188 s
+  time limit   : 559.4000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          6400343    559.8120    +0.8289
+ACO            6393475    564.6250    +0.9353
+
+Results written to N-t65b11xx_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 4661925
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.1658 s
+  time limit   : 582.9000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          3518112    583.2960    +1.1585
+ACO            3525796    588.2040    +0.9426
+
+Results written to N-t65d11xx_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 4099739
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.1688 s
+  time limit   : 584.4000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          3127439    584.5310    +1.0093
+ACO            3133692    584.9530    +0.8114
+
+Results written to N-t65f11xx_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 287839
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.4564 s
+  time limit   : 728.2000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP           251726    728.5780    +0.6590
+ACO             251694    734.4220    +0.6717
+
+Results written to N-t65l11xx_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 690123
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.2188 s
+  time limit   : 609.4000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP           545813    609.9370    +0.8934
+ACO             545661    617.1250    +0.9210
+
+Results written to N-t65n11xx_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 14544836
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.5282 s
+  time limit   : 764.1000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP         11719984    764.1560    +1.1469
+ACO           11726324    770.3440    +1.0934
+
+Results written to N-t69r11xx_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 11996441
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.2030 s
+  time limit   : 601.5000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          9557774    601.5000    +0.9273
+ACO            9576975    603.8130    +0.7282
+
+Results written to N-t70b11xx_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 7584232
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.5970 s
+  time limit   : 798.5000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          5780220    798.9530    +0.7713
+ACO            5775547    802.3910    +0.8515
+
+Results written to N-t70d11xn_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 8044646
+
+Estimating average VND time (5 samples)...
+  avg VND time : 0.8780 s
+  time limit   : 439.0000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          6125547    439.0940    +0.7877
+ACO            6114793    445.2030    +0.9618
+
+Results written to N-t70d11xx_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 6772195
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.1282 s
+  time limit   : 564.1000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          5091147    564.5310    +1.1446
+ACO            5086758    566.7500    +1.2299
+
+Results written to N-t70f11xx_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 497164
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.2750 s
+  time limit   : 637.5000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP           429308    637.6880    +1.7292
+ACO             432522    637.7190    +0.9934
+
+Results written to N-t70l11xx_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 1177427
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.0344 s
+  time limit   : 517.2000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP           936905    517.7500    +1.2654
+ACO             937734    518.2030    +1.1781
+
+Results written to N-t70n11xx_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 12179489
+
+Estimating average VND time (5 samples)...
+  avg VND time : 0.9562 s
+  time limit   : 478.1000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          9338952    478.4530    +0.6076
+ACO            9321754    480.7030    +0.7907
+
+Results written to N-t74d11xx_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 12504410
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.1188 s
+  time limit   : 559.4000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          9580164    559.9840    +0.6428
+ACO            9550342    567.5470    +0.9521
+
+Results written to N-t75d11xx_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 51072223
+
+Estimating average VND time (5 samples)...
+  avg VND time : 0.9938 s
+  time limit   : 496.9000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP         41211675    497.1410    +0.8624
+ACO           41210853    499.8900    +0.8644
+
+Results written to N-t75e11xx_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 1960711
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.0344 s
+  time limit   : 517.2000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          1534184    517.5000    +0.4808
+ACO            1529043    522.5150    +0.8143
+
+Results written to N-t75k11xx_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 2165713
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.2280 s
+  time limit   : 614.0000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          1725596    614.0940    +1.0038
+ACO            1720363    618.9530    +1.3041
+
+Results written to N-t75n11xx_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 1085024
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.2250 s
+  time limit   : 612.5000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP           831225    612.7500    +0.8020
+ACO             831691    614.1090    +0.7463
+
+Results written to N-tiw56n54_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 1505280
+
+Estimating average VND time (5 samples)...
+  avg VND time : 0.9718 s
+  time limit   : 485.9000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          1144345    486.2030    +0.9561
+ACO            1145065    488.5160    +0.8938
+
+Results written to N-tiw56n58_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 2131162
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.2500 s
+  time limit   : 625.0000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          1609831    625.1570    +1.0505
+ACO            1611647    631.0470    +0.9388
+
+Results written to N-tiw56n62_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 2743249
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.1156 s
+  time limit   : 557.8000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          2085865    557.8280    +1.0322
+ACO            2091482    564.5470    +0.7657
+
+Results written to N-tiw56n66_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 3004119
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.0626 s
+  time limit   : 531.3000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          2351337    531.3900    +0.9098
+ACO            2351684    534.7040    +0.8952
+
+Results written to N-tiw56n67_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 5249084
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.0844 s
+  time limit   : 542.2000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          4091717    542.6870    +1.0684
+ACO            4099514    546.8280    +0.8799
+
+Results written to N-tiw56n72_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 1235165
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.0438 s
+  time limit   : 521.9000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP           947287    522.1870    +1.1381
+ACO             950569    523.5940    +0.7956
+
+Results written to N-tiw56r54_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 1584460
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.0812 s
+  time limit   : 540.6000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          1208965    540.8750    +0.8472
+ACO            1207672    543.0620    +0.9533
+
+Results written to N-tiw56r58_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 2529673
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.0844 s
+  time limit   : 542.2000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          1917472    542.5000    +1.1997
+ACO            1918456    544.4690    +1.1490
+
+Results written to N-tiw56r66_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 2638510
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.0374 s
+  time limit   : 518.7000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          2040878    519.1250    +0.7523
+ACO            2043754    522.4060    +0.6124
+
+Results written to N-tiw56r67_150-sls-result.csv
+Instance loaded. n = 150
+
+RNG seed: 3653010
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.2876 s
+  time limit   : 643.8000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          2793825    643.8750    +1.0600
+ACO            2801068    647.3750    +0.8035
+
+Results written to N-tiw56r72_150-sls-result.csv
+PS C:\Users\benja\OneDrive\Bureaublad\vub\master_ai\semester_2\heuristic\task 2\Implementation_exercise_2\x64\Debug>

@@ -1,0 +1,15 @@
+﻿  aco.c
+  algorithms.c
+  cw.c
+  grasp.c
+  instance.c
+  main.c
+  main_lop.c
+  main_sls.c
+  main_vnd.c
+  optimization.c
+  timer.c
+  utilities.c
+  vnd.c
+  Generating Code...
+  Implementation_exercise_2.vcxproj -> C:\Users\benja\OneDrive\Bureaublad\vub\master_ai\semester_2\heuristic\task 2\Implementation_exercise_2\x64\Debug\Implementation_exercise_2.exe

@@ -1,0 +1,188 @@
+PS C:\Users\benja\OneDrive\Bureaublad\vub\master_ai\semester_2\heuristic\task 2\Implementation_exercise_2\x64\Debug> $best = @{}
+PS C:\Users\benja\OneDrive\Bureaublad\vub\master_ai\semester_2\heuristic\task 2\Implementation_exercise_2\x64\Debug> Get-Content "..\..\data\best_known\best_known.txt" | ForEach-Object {
+>>     $parts = $_ -split "\s+"
+>>     if ($parts.Count -ge 2) { $best[$parts[0]] = $parts[1] }
+>> }
+PS C:\Users\benja\OneDrive\Bureaublad\vub\master_ai\semester_2\heuristic\task 2\Implementation_exercise_2\x64\Debug>
+PS C:\Users\benja\OneDrive\Bureaublad\vub\master_ai\semester_2\heuristic\task 2\Implementation_exercise_2\x64\Debug> $first2 = Get-ChildItem "..\..\data\instances" -File |
+>>           Where-Object { $_.Name -like "*150*" } |
+>>           Sort-Object Name |
+>>           Select-Object -First 2
+PS C:\Users\benja\OneDrive\Bureaublad\vub\master_ai\semester_2\heuristic\task 2\Implementation_exercise_2\x64\Debug>
+PS C:\Users\benja\OneDrive\Bureaublad\vub\master_ai\semester_2\heuristic\task 2\Implementation_exercise_2\x64\Debug> foreach ($f in $first2) {
+>>     $b = $best[$f.Name]
+>>     if ($b) {
+>>         # Target = 0.5% worse than best known
+>>         $target = [math]::Floor([long]$b * 0.995)
+>>         Write-Host "Instance: $($f.Name)  best_known: $b  target: $target"
+>>         ./Implementation_exercise_2.exe -m sls -i $f.FullName -b $b -r $target -R 25
+>>     }
+>> }
+Instance: N-be75eec_150  best_known: 3482828  target: 3465413
+Instance loaded. n = 150
+
+RNG seed: 4160193
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.1250 s
+  time limit   : 562.5000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          3453041    563.1560    +0.8553
+ACO            3452676    565.8750    +0.8657
+
+Results written to N-be75eec_150-sls-result.csv
+
+--- Run-Time Distribution Analysis ---
+Target: 3465413   Cut-off: 11.25 s   Reps: 25
+
+
+  RTD for GRASP  (target=3465413, cutoff=11.25 s, reps=25)
+    rep   1: NOT reached (best=3433827)
+    rep   2: NOT reached (best=3463789)
+    rep   3: NOT reached (best=3442129)
+    rep   4: NOT reached (best=3433948)
+    rep   5: NOT reached (best=3435486)
+    rep   6: NOT reached (best=3429650)
+    rep   7: NOT reached (best=3434740)
+    rep   8: NOT reached (best=3439857)
+    rep   9: NOT reached (best=3450548)
+    rep  10: NOT reached (best=3439436)
+    rep  11: NOT reached (best=3446367)
+    rep  12: NOT reached (best=3438641)
+    rep  13: NOT reached (best=3428765)
+    rep  14: NOT reached (best=3437362)
+    rep  15: NOT reached (best=3439119)
+    rep  16: NOT reached (best=3441747)
+    rep  17: NOT reached (best=3437528)
+    rep  18: NOT reached (best=3448917)
+    rep  19: NOT reached (best=3443919)
+    rep  20: NOT reached (best=3450094)
+    rep  21: NOT reached (best=3432300)
+    rep  22: NOT reached (best=3435511)
+    rep  23: NOT reached (best=3454950)
+    rep  24: NOT reached (best=3441131)
+    rep  25: NOT reached (best=3437186)
+  ----------------------------------------
+  Success rate : 0 / 25
+  Avg time-to-target (successful only): N/A
+
+  RTD for ACO  (target=3465413, cutoff=11.25 s, reps=25)
+    rep   1: NOT reached (best=3439120)
+    rep   2: NOT reached (best=3444171)
+    rep   3: NOT reached (best=3439398)
+    rep   4: NOT reached (best=3438503)
+    rep   5: NOT reached (best=3446742)
+    rep   6: NOT reached (best=3447804)
+    rep   7: NOT reached (best=3446991)
+    rep   8: NOT reached (best=3442487)
+    rep   9: NOT reached (best=3436960)
+    rep  10: NOT reached (best=3442112)
+    rep  11: NOT reached (best=3439911)
+    rep  12: NOT reached (best=3450054)
+    rep  13: NOT reached (best=3440328)
+    rep  14: NOT reached (best=3442966)
+    rep  15: NOT reached (best=3440202)
+    rep  16: NOT reached (best=3447885)
+    rep  17: NOT reached (best=3436992)
+    rep  18: NOT reached (best=3440975)
+    rep  19: NOT reached (best=3449662)
+    rep  20: NOT reached (best=3444343)
+    rep  21: NOT reached (best=3445495)
+    rep  22: NOT reached (best=3449314)
+    rep  23: NOT reached (best=3432787)
+    rep  24: NOT reached (best=3435391)
+    rep  25: NOT reached (best=3446046)
+  ----------------------------------------
+  Success rate : 0 / 25
+  Avg time-to-target (successful only): N/A
+
+RTD data written to N-be75eec_150-rtd.csv
+Instance: N-be75np_150  best_known: 7174325  target: 7138453
+Instance loaded. n = 150
+
+RNG seed: 9029163
+
+Estimating average VND time (5 samples)...
+  avg VND time : 1.2342 s
+  time limit   : 617.1000 s  (500 x avg VND)
+
+Running GRASP...
+Running ACO...
+
+Alg               Cost    Time (s)    Dev (%)
+------  --------------  ----------  ---------
+GRASP          7126750    617.4540    +0.6631
+ACO            7116125    619.9370    +0.8112
+
+Results written to N-be75np_150-sls-result.csv
+
+--- Run-Time Distribution Analysis ---
+Target: 7138453   Cut-off: 12.34 s   Reps: 25
+
+
+  RTD for GRASP  (target=7138453, cutoff=12.34 s, reps=25)
+    rep   1: NOT reached (best=7109007)
+    rep   2: NOT reached (best=7094247)
+    rep   3: NOT reached (best=7089187)
+    rep   4: NOT reached (best=7100292)
+    rep   5: NOT reached (best=7099512)
+    rep   6: NOT reached (best=7108042)
+    rep   7: NOT reached (best=7089563)
+    rep   8: NOT reached (best=7090916)
+    rep   9: NOT reached (best=7110672)
+    rep  10: NOT reached (best=7095106)
+    rep  11: NOT reached (best=7096886)
+    rep  12: NOT reached (best=7086488)
+    rep  13: NOT reached (best=7104566)
+    rep  14: NOT reached (best=7106015)
+    rep  15: NOT reached (best=7095647)
+    rep  16: NOT reached (best=7099747)
+    rep  17: NOT reached (best=7100594)
+    rep  18: NOT reached (best=7094165)
+    rep  19: NOT reached (best=7093634)
+    rep  20: NOT reached (best=7077261)
+    rep  21: NOT reached (best=7095140)
+    rep  22: NOT reached (best=7113861)
+    rep  23: NOT reached (best=7111052)
+    rep  24: NOT reached (best=7094844)
+    rep  25: NOT reached (best=7094492)
+  ----------------------------------------
+  Success rate : 0 / 25
+  Avg time-to-target (successful only): N/A
+
+  RTD for ACO  (target=7138453, cutoff=12.34 s, reps=25)
+    rep   1: NOT reached (best=7090650)
+    rep   2: NOT reached (best=7093626)
+    rep   3: NOT reached (best=7095294)
+    rep   4: NOT reached (best=7087774)
+    rep   5: NOT reached (best=7100237)
+    rep   6: NOT reached (best=7072797)
+    rep   7: NOT reached (best=7087867)
+    rep   8: NOT reached (best=7094694)
+    rep   9: NOT reached (best=7099020)
+    rep  10: NOT reached (best=7103689)
+    rep  11: NOT reached (best=7112640)
+    rep  12: NOT reached (best=7099307)
+    rep  13: NOT reached (best=7105175)
+    rep  14: NOT reached (best=7115606)
+    rep  15: NOT reached (best=7090706)
+    rep  16: NOT reached (best=7103404)
+    rep  17: NOT reached (best=7094376)
+    rep  18: NOT reached (best=7104062)
+    rep  19: NOT reached (best=7102741)
+    rep  20: NOT reached (best=7080173)
+    rep  21: NOT reached (best=7100833)
+    rep  22: NOT reached (best=7091298)
+    rep  23: NOT reached (best=7101246)
+    rep  24: NOT reached (best=7084756)
+    rep  25: NOT reached (best=7085731)
+  ----------------------------------------
+  Success rate : 0 / 25
+  Avg time-to-target (successful only): N/A
+
+RTD data written to N-be75np_150-rtd.csv
